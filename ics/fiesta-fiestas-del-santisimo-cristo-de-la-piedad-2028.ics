@@ -4,13 +4,13 @@ PRODID:-//Ayuntamiento de Usagre//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-fiestas-del-santisimo-cristo-de-la-piedad-2026@usagre.agenda
-DTSTAMP:20261231T131232Z
-DTSTART;VALUE=DATE:20260914
-DTEND;VALUE=DATE:20260915
+UID:fiesta-fiestas-del-santisimo-cristo-de-la-piedad-2028@usagre.agenda
+DTSTAMP:20270101T134432Z
+DTSTART;VALUE=DATE:20280914
+DTEND;VALUE=DATE:20280915
 SUMMARY:Fiestas del Santísimo Cristo de la Piedad
 LOCATION:Del 13 al 16 de septiembre\; la procesión\, el 14\, Usagre
 URL:https://alvarotaiagu.github.io/ayuntamiento-usagre-web/agenda.html#even
- to-fiesta-fiestas-del-santisimo-cristo-de-la-piedad-2026
+ to-fiesta-fiestas-del-santisimo-cristo-de-la-piedad-2028
 END:VEVENT
 END:VCALENDAR

@@ -4,12 +4,12 @@ PRODID:-//Ayuntamiento de Usagre//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-romeria-de-san-isidro-2026@usagre.agenda
-DTSTAMP:20261231T131232Z
-DTSTART;VALUE=DATE:20260515
-DTEND;VALUE=DATE:20260516
-SUMMARY:Romería de San Isidro
+UID:fiesta-san-blas-el-dia-de-la-piedra-2028@usagre.agenda
+DTSTAMP:20270101T134432Z
+DTSTART;VALUE=DATE:20280203
+DTEND;VALUE=DATE:20280204
+SUMMARY:San Blas\, el día de la piedra
 URL:https://alvarotaiagu.github.io/ayuntamiento-usagre-web/agenda.html#even
- to-fiesta-romeria-de-san-isidro-2026
+ to-fiesta-san-blas-el-dia-de-la-piedra-2028
 END:VEVENT
 END:VCALENDAR

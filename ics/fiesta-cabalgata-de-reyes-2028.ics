@@ -4,12 +4,12 @@ PRODID:-//Ayuntamiento de Usagre//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-cabalgata-de-reyes-2026@usagre.agenda
-DTSTAMP:20261231T131232Z
-DTSTART;VALUE=DATE:20260105
-DTEND;VALUE=DATE:20260106
+UID:fiesta-cabalgata-de-reyes-2028@usagre.agenda
+DTSTAMP:20270101T134432Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280106
 SUMMARY:Cabalgata de Reyes
 URL:https://alvarotaiagu.github.io/ayuntamiento-usagre-web/agenda.html#even
- to-fiesta-cabalgata-de-reyes-2026
+ to-fiesta-cabalgata-de-reyes-2028
 END:VEVENT
 END:VCALENDAR

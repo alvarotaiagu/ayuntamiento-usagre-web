@@ -4,12 +4,12 @@ PRODID:-//Ayuntamiento de Usagre//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-san-blas-el-dia-de-la-piedra-2026@usagre.agenda
-DTSTAMP:20261231T131232Z
-DTSTART;VALUE=DATE:20260203
-DTEND;VALUE=DATE:20260204
-SUMMARY:San Blas\, el día de la piedra
+UID:fiesta-san-lucas-patron-2028@usagre.agenda
+DTSTAMP:20270101T134432Z
+DTSTART;VALUE=DATE:20281018
+DTEND;VALUE=DATE:20281019
+SUMMARY:San Lucas\, patrón
 URL:https://alvarotaiagu.github.io/ayuntamiento-usagre-web/agenda.html#even
- to-fiesta-san-blas-el-dia-de-la-piedra-2026
+ to-fiesta-san-lucas-patron-2028
 END:VEVENT
 END:VCALENDAR
